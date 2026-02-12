@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-gb">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="red dead redemption quiz" />
+
+    <title>RDR2 Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="quiz-wrapper">
+      <a
+        href="index.html"
+        class="back-btn"
+        style="position: absolute; top: 20px; left: 20px"
+        >Home</a
+      >
+
+      <div class="quiz-container">
+        <div id="start-screen">
+          <h2>Wait a minute... Who are you?</h2>
+          <p>Discover which Van der Lynde gang member you are.</p>
+          <button class="action-btn" onclick="nextQuestion()">Begin</button>
+        </div>
+
+        <div id="question-screen" class="hidden">
+          <h3 id="q-text">Question Text</h3>
+          <div id="q-options" class="options-grid"></div>
+        </div>
+
+        <div id="result-screen" class="hidden">
+          <h2>You are...</h2>
+          <img id="res-img" src="" style="width: 150px; border-radius: 50%" />
+          <h3 id="res-name">Name</h3>
+          <p id="res-desc">Description</p>
+          <a href="quiz.html" class="action-btn">Do It Again</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
