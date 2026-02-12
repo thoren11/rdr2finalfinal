@@ -1,6 +1,6 @@
 # rdr2finalfinal
 
-# This website contains the compenduim of Red Dead Redemption 2 and a little quiz that tells the user which Van der Lynde gang memeber they are. 
+### This website contains the compenduim of Red Dead Redemption 2 and a little quiz that tells the user which Van der Lynde gang memeber they are. 
 ## Features Overview
 ### Landing page contains the buttons to Compendium and Quiz
 ### Compendium contains inventory of Horses and Guns 
